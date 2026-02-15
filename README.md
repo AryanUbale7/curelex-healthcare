@@ -1,16 +1,49 @@
-# React + Vite
+# 🏥 Curelex - Intelligent & Seamless Healthcare Platform
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Curelex is a premium, modern digital healthcare ecosystem designed to bridge the gap between patients and medical professionals. Built with a focus on security, high-performance UI, and seamless user experience, it features futuristic 3D biometric visuals and a comprehensive health management dashboard.
 
-Currently, two official plugins are available:
+![Curelex Header](public/logo.png)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Key Features
 
-## React Compiler
+- **Futuristic Hero UI:** Integration of 3D biometric visuals with real-time scanning simulations.
+- **Premium Patient Dashboard:** Interactive timeline for medical history, prescription tracking, and symptom monitoring.
+- **Secure Authentication:** Dual authentication system for Patients and Doctors with protected routes.
+- **Glassmorphism Design:** Modern UI components using Tailwind CSS and Framer Motion for smooth transitions.
+- **Responsive Layout:** Fully optimized for Mobile, Tablet, and Desktop screens.
+- **Interactive Forms:** Multi-step registration with Aadhaar verification and emergency contact integration.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tech Stack
 
-## Expanding the ESLint configuration
+- **Frontend:** React.js (Vite)
+- **Styling:** Tailwind CSS (Custom Design System)
+- **Animations:** Framer Motion
+- **Icons:** Lucide React
+- **Routing:** React Router DOM v6
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Project Structure
+
+```text
+curelex-healthcare/
+├── public/                 # Static assets (Logos, 3D Images)
+│   ├── logo.png            # Curelex Official Logo
+│   └── hero-heart.jpg      # Futuristic Heart AI Visual
+├── src/
+│   ├── components/         # Reusable UI Components
+│   │   ├── Navbar.jsx      # Dynamic navigation with brand theme
+│   │   └── Footer.jsx      # Professional multi-column footer
+│   ├── layouts/
+│   │   └── DashboardLayout.jsx # Premium Sidebar & Layout for Auth Users
+│   ├── pages/              # Main Application Screens
+│   │   ├── Home.jsx        # Advanced Landing Page with 3D Visuals
+│   │   ├── About.jsx       # Company Journey & Core Values
+│   │   ├── Contact.jsx     # Glassmorphic Contact form & Live Chat mock
+│   │   ├── PatientSignin.jsx # Secure login with Auth Token simulation
+│   │   ├── PatientSignup.jsx # Multi-field registration form
+│   │   ├── ForgotPassword.jsx # Multi-step recovery flow
+│   │   └── PatientDashboard.jsx # Post-login health management UI
+│   ├── App.jsx             # Route definitions and Protected Routes
+│   ├── main.jsx            # Entry point
+│   └── index.css           # Global styles and Tailwind directives
+├── tailwind.config.js      # Custom Curelex Color Palette & 3D Shadows
+└── package.json            # Dependencies and Scripts
